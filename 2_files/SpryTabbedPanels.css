@@ -1,0 +1,121 @@
+
+.TabbedPanels {
+	margin: 0px;
+	padding: 0px;
+	float: left;
+	clear: none;
+	width: 100%; /* IE Hack to force proper layout when preceded by a paragraph. (hasLayout Bug)*/
+}
+
+
+.TabbedPanelsTabGroup {
+	margin: 0px;
+	padding: 0px;
+}
+
+
+.TabbedPanelsTab {
+	position: relative;
+	top: 1px;
+	float: left;
+	padding: 0px;
+	padding-top: 9px;
+	margin: 0px 3px 0px 0px;
+	height:16px;
+	width:175px;
+	font: bold 11px Verdana, Arial, Helvetica, sans-serif;
+	background-color:#b5b8b9;
+	list-style: none;
+	border-left: solid 0px #999;
+	border-bottom: solid 0px #999;
+	border-top: solid 0px #999;
+	border-right: solid 0px #999;
+	-moz-user-select: none;
+	-khtml-user-select: none;
+	text-align:center;
+	cursor: pointer;
+}
+
+
+.TabbedPanelsTabHover {
+	background:url(../images/tab_bg2.jpg) left top;
+	color:#FFFFFF;
+	height:16px;
+	width:175px;
+	padding: 0px;
+	padding-top: 9px;
+}
+
+
+.TabbedPanelsTabSelected {
+	background:url(../images/tab_bg2.jpg) left top;
+	color:#FFFFFF;
+	border-bottom: 1px solid #EEE;
+	height:16px;
+	width:175px;
+	padding: 0px;
+	padding-top: 9px;
+}
+
+
+.TabbedPanelsTab a {
+	color: black;
+	text-decoration: none;
+}
+
+
+.TabbedPanelsContentGroup {
+	clear: both;
+	border-left: solid 1px #999;
+	border-bottom: solid 1px #999;
+	border-top: solid 1px #999;
+	border-right: solid 1px #999;
+	background-color: #EEE;
+}
+
+
+.TabbedPanelsContent {
+	padding: 4px;
+}
+
+
+.TabbedPanelsContentVisible {
+}
+
+
+.VTabbedPanels .TabbedPanelsTabGroup {
+	float: left;
+	width: 10em;
+	height: 20em;
+	background-color: #EEE;
+	position: relative;
+	border-top: solid 1px #999;
+	border-right: solid 1px #999;
+	border-left: solid 1px #CCC;
+	border-bottom: solid 1px #CCC;
+}
+
+
+.VTabbedPanels .TabbedPanelsTab {
+	float: none;
+	margin: 0px;
+	border-top: none;
+	border-left: none;
+	border-right: none;
+}
+
+
+.VTabbedPanels .TabbedPanelsTabSelected {
+	background-color: #EEE;
+	border-bottom: solid 1px #999;
+}
+
+
+.VTabbedPanels .TabbedPanelsContentGroup {
+	clear: none;
+	float: left;
+	padding: 0px;
+	width: 30em;
+	height: 20em;
+}
+

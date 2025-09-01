@@ -1,0 +1,189 @@
+
+/*
+
+This site powered by: 
+iBongo IT Solutions Pvt. Ltd. 
+Contact Person: Veeru Duggineni
+Email Address: veeru@ibongo.com/
+
+*/
+
+body{
+background:#eaeaea;
+margin:0px;
+}
+
+.exam{
+font-family:Arial, Helvetica, sans-serif;
+color:#8d306c;
+font-size:30px;
+font-weight:normal;
+text-shadow: #8d8d8d 0px 2px 2px;
+
+}
+
+.vsu{
+font-family:Arial, Helvetica, sans-serif;
+color:#000;
+font-size:21px;
+font-weight:normal;
+}
+
+.address{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#666666;
+font-size:12px;
+font-weight:normal;
+}
+
+.address1{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#666666;
+font-size:11px;
+font-weight:normal;
+}
+
+.nameshead{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#CC3300;
+font-size:12px;
+font-weight:normal;
+}
+
+.lightblack{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#333333;
+font-size:12px;
+font-weight:normal;
+}
+
+.white{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#fff;
+font-size:12px;
+font-weight:normal;
+}
+
+
+ul{
+list-style-type:none;
+margin:0;
+padding:0;
+}
+
+li{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#333333;
+font-size:11px;
+text-decoration:none;
+line-height:25px;
+padding-left:7px;
+background:url(bullet.gif) left top no-repeat;
+border-bottom:1px solid #ffffff;
+}
+
+a{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#044df2;
+font-size:11px;
+text-decoration:none;
+line-height:20px;
+}
+
+a:hover{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#ff0000;
+font-size:11px;
+text-decoration:none;
+}
+
+.footertext{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#b5b8b9;
+font-size:11px;
+text-decoration:none;
+line-height:20px;
+}
+
+a.toplinks{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#fff;
+font-size:11px;
+text-decoration:none;
+font-weight:bold;
+border-right:1px solid #CCCCCC;
+padding:2px 6px 2px 7px;
+}
+
+a.toplinks:hover{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#ffffff;
+font-size:11px;
+text-decoration:none;
+font-weight:bold;
+border:1px solid #CCCCCC;
+padding:2px 6px 2px 6px;
+background:#d14836;
+b
+}
+
+.bodytext{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#333;
+font-size:13px;
+font-weight:normal;
+line-height:23px;
+}
+
+.tag{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#e98b30;
+font-size:29px;
+text-decoration:none;
+}
+
+.tableborder{
+border:1px solid #dddddd;
+}
+
+
+.buttons{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#fff;
+font-size:11px;
+text-decoration:none;
+font-weight:bold;
+background:#424a4d;
+border:1px solid #999999;
+padding:3px 10px 3px 10px;
+}
+
+.buttons:hover{
+font-family:Verdana, Arial, Helvetica, sans-serif;
+color:#fff;
+font-size:11px;
+text-decoration:none;
+font-weight:bold;
+background:#d14836;
+border:1px solid #999999;
+padding:3px 10px 3px 10px;
+}
+
+
+.pageheader {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 19px;
+	color:#cc3300;
+	border-bottom:1px solid #333;
+}
+
+
+.row1{
+background:#f1f1f1 url(bullet.gif) left top no-repeat;
+list-style:none;
+}
+
+.row2{
+background:#f9f9f9 url(bullet.gif) left top no-repeat;
+list-style:none;
+}
